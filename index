@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy - AI Spend Tracker</title>
+
+<style>
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:#f5f7fb;
+    color:#333;
+    max-width:900px;
+    margin:auto;
+    padding:40px;
+    line-height:1.7;
+}
+h1,h2{
+    color:#1b4dd8;
+}
+.container{
+    background:#fff;
+    padding:40px;
+    border-radius:10px;
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>Privacy Policy</h1>
+
+<p><strong>Last Updated:</strong> July 17, 2026</p>
+
+<p>AI Spend Tracker respects your privacy. This Privacy Policy explains how the application handles your information.</p>
+
+<h2>Information We Collect</h2>
+
+<p>AI Spend Tracker processes SMS messages only to identify financial transaction notifications and automatically organize your spending.</p>
+
+<p>All SMS processing happens locally on your device.</p>
+
+<p>We do not upload, store, or share your SMS messages on external servers.</p>
+
+<h2>Permissions Used</h2>
+
+<ul>
+<li>SMS Permission – Used only to detect bank transaction messages.</li>
+<li>Notification Permission – Used to display reminders and spending alerts.</li>
+<li>Storage Permission (if applicable) – Used only for exporting reports selected by the user.</li>
+</ul>
+
+<h2>Data Storage</h2>
+
+<p>Your financial information is stored locally on your device.</p>
+
+<p>No financial data is transmitted to our servers.</p>
+
+<h2>Third-Party Services</h2>
+
+<p>The application may use Google Play Services or Firebase Analytics (if enabled) for crash reporting and app performance.</p>
+
+<h2>Data Security</h2>
+
+<p>We take reasonable steps to protect your information. Since data is stored locally, only you have access to your financial records.</p>
+
+<h2>Your Rights</h2>
+
+<p>You may delete all app data at any time by clearing the application's storage or uninstalling the app.</p>
+
+<h2>Children's Privacy</h2>
+
+<p>This application is not intended for children under the age of 13.</p>
+
+<h2>Changes to this Privacy Policy</h2>
+
+<p>We may update this Privacy Policy from time to time.</p>
+
+<h2>Contact</h2>
+
+<p>If you have any questions, contact us at:</p>
+
+<p><strong>Email:</strong> hemanthrajsoft@gmail.com</p>
+
+</div>
+
+</body>
+</html>
